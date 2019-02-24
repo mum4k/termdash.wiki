@@ -7,3 +7,6 @@
 ## Help
 
 - [[Talk to us|talk-to-us]]
+
+## [[API Reference|api-reference]]
+

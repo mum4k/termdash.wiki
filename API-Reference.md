@@ -12,7 +12,7 @@ There might still be breaking changes to the public API, at least until the proj
 
 ## The public API
 
-- [[Terminal|terminal-api]]
-- [[Termdash|termdash-api]]
-- [[Container|container-api]]
-- [[Widgets|widgets-api]]
+- [[Terminal API|terminal-api]]
+- [[Termdash API|termdash-api]]
+- [[Container API|container-api]]
+- [[Widgets API|widgets-api]]

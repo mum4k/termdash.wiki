@@ -1,2 +1,2 @@
-[[Home|home]]
-[[Introduction|introduction]]
+- [[Home|home]]
+- [[Introduction|introduction]]

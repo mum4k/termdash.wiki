@@ -5,4 +5,4 @@
 
 ## Help
 
-- [Talk to us|talk-to-us]
+- [[Talk to us|talk-to-us]]

@@ -2,7 +2,7 @@ Welcome to **Termdash** - an open-source, cross-platform customizable terminal d
 
 This wiki is the main source of documentation for **users** and **developers* working with or contributing to the Termdash project.
 
-# Resources
+## Resources
 
 - Introduction
 - Installing
@@ -12,9 +12,9 @@ This wiki is the main source of documentation for **users** and **developers* wo
 - Tutorials
 - Widgets
 
-# Getting started
+## Getting started
 
-# Supported Environments
+## Supported Environments
 
-# Questions or need help?
+## Questions or need help?
 See the [[Talk to us|Talk-to-us]] for different ways of getting in touch.

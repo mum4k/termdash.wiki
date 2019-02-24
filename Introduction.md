@@ -22,4 +22,4 @@ The widgets are the interactive elements of Termdash, they can display data, sho
 
 ## More resources
 
-Refer to the [[API reference|api-reference]] or the Examples to learn more.
+Refer to the [[API reference|api-reference]] or the [[Examples|examples]] to learn more.

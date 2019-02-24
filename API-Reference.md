@@ -13,7 +13,7 @@ There might still be breaking changes to the public API, at least until the proj
 ## The public API
 
 ### Terminal layer
-- [[Terminal API|terminal-api]]
+- [[Termbox API|terminal-api]]
 
 ### Infrastructure layer
 - [[Termdash API|termdash-api]]

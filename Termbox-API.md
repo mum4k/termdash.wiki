@@ -23,7 +23,7 @@ This interface is used to provide optional arguments to **New**.
 
 ### [termbox.ColorMode](https://github.com/mum4k/termdash/blob/614d6ed82014e343ca40f25ee1bed8dfbd452830/terminal/termbox/termbox.go#L45-L51)
 
-Used to set the color mode in which the terminal will be initialised. The available color modes are documented in the [[Terminalapi API|terminalapi-api]]. The following example sets the color mode to support 256 colors.
+Used to set the color mode in which the terminal will be initialised. The available color modes are documented in the [[Terminal API|terminal-api]]. The following example sets the color mode to support 256 colors.
 
 ```go
 tb, err := termbox.New(termbox.ColorMode(terminalapi.ColorMode256))

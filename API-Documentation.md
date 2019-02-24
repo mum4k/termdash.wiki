@@ -1,4 +1,4 @@
-# API Reference
+# API Documentation
 
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash?status.png)](https://godoc.org/github.com/mum4k/termdash)
 

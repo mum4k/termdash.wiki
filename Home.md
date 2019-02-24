@@ -17,4 +17,4 @@ This wiki is the main source of documentation for **users** and **developers* wo
 # Supported Environments
 
 # Questions or need help?
-See the [[Talk to us|talktous]]
+See the [[Talk to us|talktous]] for different ways of getting in touch.

@@ -5,7 +5,7 @@ This wiki is the main source of documentation for **users** and **developers** w
 ## Resources
 
 - [[Introduction|introduction]]
-- [[API Reference|api-reference]]
+- [WIP] [[API Reference|api-reference]]
 - [Release Notes](https://github.com/mum4k/termdash/blob/master/CHANGELOG.md)
 - [TODO] Examples
 - [TODO] Tutorials

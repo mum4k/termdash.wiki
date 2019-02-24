@@ -2,6 +2,7 @@
 
 - [[Home|home]]
 - [[Introduction|introduction]]
+- [Release notes](https://github.com/mum4k/termdash/blob/master/CHANGELOG.md)
 
 ## Help
 

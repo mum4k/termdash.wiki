@@ -4,9 +4,14 @@ Termdash aims to enable developers to create command line applications. This is 
 
 Developers interact with the following Termdash layers:
 
+- The terminal implementations in the [terminal/](https://github.com/mum4k/termdash/tree/master/terminal) directory.
 - The infrastructure in the [termdash](https://github.com/mum4k/termdash/tree/master/termdash.go) package.
 - The container in the [container](https://github.com/mum4k/termdash/tree/master/container/container.go) package.
 - The widgets in the [widgets/](https://github.com/mum4k/termdash/tree/master/widgets) directory.
+
+## The terminal
+
+The terminal directory contains terminal drivers, i.e. libraries that expose a cell view of the terminal. This is separately exposed so that multiple implementations are possible.
 
 ## The infrastructure
 

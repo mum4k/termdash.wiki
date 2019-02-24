@@ -9,3 +9,11 @@ Not all packages in this repository are public. Private packages can be identifi
 ## API Maturity
 
 There might still be breaking changes to the public API, at least until the project reaches version 1.0.0. Any breaking changes will be published in the [changelog](https://github.com/mum4k/termdash/blob/master/CHANGELOG.md).
+
+## The public API
+
+### Termdash
+
+### Container
+
+### Widgets

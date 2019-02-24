@@ -10,7 +10,7 @@
 
 ## [[API Reference|api-reference]]
 
-- [[Terminal|terminal-api]]
-- [[Termdash|termdash-api]]
-- [[Container|container-api]]
-- [[Widgets|widgets-api]]
+- [[Terminal API|terminal-api]]
+- [[Termdash API|termdash-api]]
+- [[Container API|container-api]]
+- [[Widgets API|widgets-api]]

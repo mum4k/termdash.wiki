@@ -11,7 +11,7 @@
 ## [[API Reference|api-reference]]
 
 ### Terminal layer
-- [[Termbox API|terminal-api]]
+- [[Termbox API|termbox-api]]
 
 ### Infrastructure layer
 - [[Termdash API|termdash-api]]

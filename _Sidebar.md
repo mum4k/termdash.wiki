@@ -10,7 +10,10 @@
 
 ## [[API Reference|api-reference]]
 
-- [[Terminal API|terminal-api]]
+### Terminal layer
+- [[Termbox API|terminal-api]]
+
+###
 - [[Termdash API|termdash-api]]
 - [[Container API|container-api]]
 - [[Widgets API|widgets-api]]

@@ -7,9 +7,9 @@ This wiki is the main source of documentation for **users** and **developers** w
 - [[Introduction|introduction]]
 - [[API Reference|api-reference]]
 - [Release Notes](https://github.com/mum4k/termdash/blob/master/CHANGELOG.md)
-- Examples
-- Tutorials
-- Widgets
+- [TODO] Examples
+- [TODO] Tutorials
+- [TODO] Widgets
 - [High-level design](https://github.com/mum4k/termdash/tree/master/doc/hld.md)
 
 ## Getting started

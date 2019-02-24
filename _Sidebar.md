@@ -15,8 +15,8 @@
 - [[Cell|cell-api]]
 - [[Keyboard|keyboard-api]]
 - [[Mouse|mouse-api]]
-- [[Termbox|termbox-api]]
 - [[Terminal|terminal-api]]
+  - [[Termbox|termbox-api]]
 
 ### Infrastructure layer
 

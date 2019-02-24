@@ -20,6 +20,8 @@
 
 ### Infrastructure layer
 
+- [[Align|align-api]]
+- [[Linestyle|linestyle-api]]
 - [[Termdash|termdash-api]]
 
 ### Container layer

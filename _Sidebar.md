@@ -11,15 +11,21 @@
 ## [[API Documentation|api-documentation]]
 
 ### Terminal layer
-- [[Terminal|terminal-api]]
+
 - [[Cell|cell-api]]
+- [[Keyboard|keyboard-api]]
+- [[Mouse|mouse-api]]
 - [[Termbox|termbox-api]]
+- [[Terminal|terminal-api]]
 
 ### Infrastructure layer
+
 - [[Termdash|termdash-api]]
 
 ### Container layer
+
 - [[Container|container-api]]
 
 ### Widgets layer
+
 - [[Widgets|widgets-api]]

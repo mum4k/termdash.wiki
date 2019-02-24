@@ -12,7 +12,7 @@
 
 ### Terminal layer
 - [[Terminal API|terminal-api]]
-  - [[Cell API|cell-api]]
+- [[Cell API|cell-api]]
 - [[Termbox API|termbox-api]]
 
 ### Infrastructure layer

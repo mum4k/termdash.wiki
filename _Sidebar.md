@@ -8,7 +8,7 @@
 
 - [[Talk to us|talk-to-us]]
 
-## [[API Reference|api-reference]]
+## [[API Documentation|api-documentation]]
 
 ### Terminal layer
 - [[Terminal API|terminal-api]]

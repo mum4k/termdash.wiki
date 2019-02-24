@@ -11,15 +11,15 @@
 ## [[API Documentation|api-documentation]]
 
 ### Terminal layer
-- [[Terminal API|terminal-api]]
-- [[Cell API|cell-api]]
-- [[Termbox API|termbox-api]]
+- [[Terminal|terminal-api]]
+- [[Cell|cell-api]]
+- [[Termbox|termbox-api]]
 
 ### Infrastructure layer
-- [[Termdash API|termdash-api]]
+- [[Termdash|termdash-api]]
 
 ### Container layer
-- [[Container API|container-api]]
+- [[Container|container-api]]
 
 ### Widgets layer
-- [[Widgets API|widgets-api]]
+- [[Widgets|widgets-api]]

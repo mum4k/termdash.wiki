@@ -13,7 +13,11 @@
 ### Terminal layer
 - [[Termbox API|terminal-api]]
 
-###
+### Infrastructure layer
 - [[Termdash API|termdash-api]]
+
+### Container layer
 - [[Container API|container-api]]
+
+### Widgets layer
 - [[Widgets API|widgets-api]]

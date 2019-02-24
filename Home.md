@@ -5,7 +5,6 @@ This wiki is the main source of documentation for **users** and **developers* wo
 ## Resources
 
 - Introduction
-- Installing
 - API Reference
 - Release Notes
 - Examples

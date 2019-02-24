@@ -9,6 +9,15 @@ The [termdash](https://github.com/mum4k/termdash/blob/master/termdash.go) packag
 - Process runtime errors.
 - Subscribe to keyboard and mouse events.
 
+## Controlling screen redraw
+
+There are two main ways of how users of Termdash can controls screen redraw.
+
+- Periodic time based redraw. See the **Run** function documented below.
+- Manually triggered redraw. See the **Controller** type documented below.
+
+Apart from this, Termdash will redraw the screen each time an input event happens, e.g. a keyboard, a mouse event or a terminal resize.
+
 The public API surface of this package consists of the following:
 
 ## [termdash.Run](https://github.com/mum4k/termdash/blob/c861ecef303ac648f926597f28c9f44994a1ca8b/termdash.go#L91-L103):

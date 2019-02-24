@@ -39,4 +39,7 @@ Terminals in this mode only support the fourth range of **ColorMode256**, i.e. t
 
 This interface represents an input terminal event, which can be one of the following events:
 
-### []
+- A keyboard event.
+- A mouse event.
+- A terminal resize event.
+- An error that occurs at the terminal layer or during event processing.

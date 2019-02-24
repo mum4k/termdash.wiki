@@ -10,3 +10,6 @@
 
 ## [[API Reference|api-reference]]
 
+- Termdash API
+- Container API
+- Widgets API

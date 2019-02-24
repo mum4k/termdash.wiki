@@ -4,7 +4,7 @@ This wiki is the main source of documentation for **users** and **developers** w
 
 ## Resources
 
-- Introduction
+- [[Introduction|introduction]]
 - API Reference
 - Release Notes
 - Examples

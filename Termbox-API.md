@@ -31,3 +31,7 @@ if err != nil {
   return fmt.Errorf("termbox.New => %v", err)
 }
 ```
+
+## [termbox.Close](https://github.com/mum4k/termdash/blob/ffbf88caeddb1735dcf2a5f735eec80dc9cf9fe7/terminal/termbox/termbox.go#L158-L164)
+
+This function should be used to close the terminal and return it to a sane state once the Termbox instance isn't needed anymore.

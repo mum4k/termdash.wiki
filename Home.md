@@ -9,8 +9,8 @@ This wiki is the main source of documentation for **users** and **developers** w
 - Release Notes
 - Examples
 - Tutorials
-- Design documentation
 - Widgets
+- [High-level design](https://github.com/mum4k/termdash/blob/api-docs/doc/hld.md)
 
 ## Getting started
 

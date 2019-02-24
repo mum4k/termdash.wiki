@@ -12,8 +12,6 @@ There might still be breaking changes to the public API, at least until the proj
 
 ## The public API
 
-### Termdash
-
-### Container
-
-### Widgets
+- [[Termdash API|termdash-api]]
+- [[Container API|container-api]]
+- [[Widgets API|widgets-api]]

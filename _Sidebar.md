@@ -11,6 +11,7 @@
 ## [[API Reference|api-reference]]
 
 ### Terminal layer
+- [[Terminal API|terminal-api]]
 - [[Termbox API|termbox-api]]
 
 ### Infrastructure layer

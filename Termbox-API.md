@@ -1,3 +1,33 @@
 # Termbox API
 
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/terminal/termbox?status.png)](https://godoc.org/github.com/mum4k/termdash/terminal/termbox)
+
+The [termbox](https://github.com/mum4k/termdash/tree/master/terminal/termbox) package is a shim layer over the [termbox-go](https://github.com/nsf/termbox-go) library that provides cell based access to the terminal.
+
+The public API surface of this package consists of the following:
+
+## [termbox.New](https://github.com/mum4k/termdash/blob/614d6ed82014e343ca40f25ee1bed8dfbd452830/terminal/termbox/termbox.go#L82-L97)
+
+Users of Termdash need to provide [[Termdash API|termdash-api]] with a terminal instance. Termbox is one of the valid options. Use the **New** function to create a Terminal instance.
+
+```go
+tb, err := termbox.New()
+if err != nil {
+  return fmt.Errorf("termbox.New => %v", err)
+}
+```
+
+## [termbox.Option](https://github.com/mum4k/termdash/blob/614d6ed82014e343ca40f25ee1bed8dfbd452830/terminal/termbox/termbox.go#L28-L32)
+
+This interface is used to provide optional arguments to **New**.
+
+### [termbox.ColorMode](https://github.com/mum4k/termdash/blob/614d6ed82014e343ca40f25ee1bed8dfbd452830/terminal/termbox/termbox.go#L45-L51)
+
+Used to set the color mode in which the terminal will be initialised. The available color modes are documented in the [[Terminalapi API|terminalapi-api]]. The following example sets the color mode to support 256 colors.
+
+```go
+tb, err := termbox.New(termbox.ColorMode(terminalapi.ColorMode256))
+if err != nil {
+  return fmt.Errorf("termbox.New => %v", err)
+}
+```

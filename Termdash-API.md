@@ -7,7 +7,7 @@ The [termdash](https://github.com/mum4k/termdash/blob/master/termdash.go) packag
 - Start and stop the application.
 - Control screen redraw.
 - Process runtime errors.
-- Subscribe to keyboard an mouse events.
+- Subscribe to keyboard and mouse events.
 
 ## Starting and stopping the application
 

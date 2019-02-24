@@ -1,1 +1,1 @@
-See a typo, something missing or outright wrong? Feel free to edit the Wiki pages directly, alternatively [[Talk to us|talk-to-us]].
+See a typo, something missing or outright wrong? Feel free to edit the Wiki pages directly, alternatively [[talk to us|talk-to-us]].

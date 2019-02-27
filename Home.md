@@ -1,5 +1,7 @@
 Welcome to **Termdash** - an open-source, cross-platform customizable terminal dashboard.
 
+[[https://github.com/mum4k/termdash/blob/master/doc/images/termdashdemo_0_7_0.gif|termdashdemo]]
+
 This wiki is the main source of documentation for **users** and **developers** working with or contributing to the Termdash project.
 
 ## Resources

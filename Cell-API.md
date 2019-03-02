@@ -2,7 +2,7 @@
 
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/cell?status.png)](https://godoc.org/github.com/mum4k/termdash/cell)
 
-The [cell](https://github.com/mum4k/termdash/tree/master/cell) package exposes options that are applicable to every cell. Termdash interacts with the terminal via a cell based representation, i.e. the terminal is a 2-D buffer of cells. Each cell contains an ASCII or Unicode character and can have two options:
+The [cell](https://godoc.org/github.com/mum4k/termdash/cell) package exposes options that are applicable to every cell. Termdash interacts with the terminal via a cell based representation, i.e. the terminal is a 2-D buffer of cells. Each cell contains an ASCII or Unicode character and can have two options:
 
 - Foreground color is the color of the character.
 - Background color is the color of the non-character space in the cell.
@@ -11,7 +11,7 @@ This is a data-only package which provides types that are accepted by the infras
 
 The public API surface of this package consists of the following:
 
-## [cell.Color](https://github.com/mum4k/termdash/blob/b8591308b93dbd58d97e3a83998e180ecc17cf11/cell/color.go#L23-L24)
+## [cell.Color](https://godoc.org/github.com/mum4k/termdash/cell#Color)
 
 The **cell.Color** type represents a terminal color. Terminal colors are identified by a numerical value. A terminal can support up to 256 colors, however this depends on the terminal color mode. Refer to the [[Terminal API|terminal-api]] for details on setting the color mode.
 
@@ -31,25 +31,25 @@ The cell package provides [predefined constants](https://github.com/mum4k/termda
 
 A color is then provided to either the **cell.FgColor** or the **cell.BgColor** function to create a cell option. Libraries that deal with cells accept the created cell options.
 
-### [cell.ColorNumber](https://github.com/mum4k/termdash/blob/b8591308b93dbd58d97e3a83998e180ecc17cf11/cell/color.go#L62-L74)
+### [cell.ColorNumber](https://godoc.org/github.com/mum4k/termdash/cell#ColorNumber)
 
 The **cell.ColorNumber** function converts the provided color number to the **cell.Color** type. This function accepts the values in the **Xterm Number** column on this page:
 
 - https://jonasjacek.github.io/colors/ 
 
-### [cell.ColorRGB6](https://github.com/mum4k/termdash/blob/b8591308b93dbd58d97e3a83998e180ecc17cf11/cell/color.go#L76-L90)
+### [cell.ColorRGB6](https://godoc.org/github.com/mum4k/termdash/cell#ColorRGB6)
 
 The **cell.ColorRGB6** function converts 6-bit RGB values into the **cell.Color** type. This function accepts coordinates in the color vubes documented here:
 
 - https://superuser.com/questions/783656/whats-the-deal-with-terminal-colors
 
-### [cell.ColorRGB24](https://github.com/mum4k/termdash/blob/b8591308b93dbd58d97e3a83998e180ecc17cf11/cell/color.go#L92-L106)
+### [cell.ColorRGB24](https://godoc.org/github.com/mum4k/termdash/cell#ColorRGB24)
 
 The **cell.ColorRGB24** function converts 24-bit RGB values into the **cell.Color** type. This function accepts the values in the **RGB** column on this page:
 
 - https://jonasjacek.github.io/colors/ 
 
-## [cell.FgColor](https://github.com/mum4k/termdash/blob/b8591308b93dbd58d97e3a83998e180ecc17cf11/cell/cell.go#L52-L57)
+## [cell.FgColor](https://godoc.org/github.com/mum4k/termdash/cell#FgColor)
 
 The **cell.FgColor** option is used to set the foreground color on a cell. The following code snippet shows how to create an option that will set the cell's foreground color to blue:
 
@@ -57,7 +57,7 @@ The **cell.FgColor** option is used to set the foreground color on a cell. The f
 cell.FgColor(cell.ColorBlue)
 ```
 
-## [cell.BgColor](https://github.com/mum4k/termdash/blob/b8591308b93dbd58d97e3a83998e180ecc17cf11/cell/cell.go#L59-L64)
+## [cell.BgColor](https://godoc.org/github.com/mum4k/termdash/cell#BgColor)
 
 The **cell.BgColor** option is used to set the background color on a cell. The following code snippet shows how to create an option that will set the cell's background color to red:
 

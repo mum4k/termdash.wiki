@@ -41,14 +41,14 @@ if err != nil {
 if _, err := container.New(
     tb,
     container.SplitVertical(
-        container.Left(),                     // Container left empty in this example.
+        container.Left(),                     // Container is empty.
         container.Right(
             container.SplitHorizontal(
-                container.Top()               // Container left empty in this example.
+                container.Top()               // Container is empty.
                 container.Bottom(
                     container.SplitVertical(
-                        container.Left(),     // Container left empty in this example.
-                        container.Right(),    // Container left empty in this example.
+                        container.Left(),     // Container is empty.
+                        container.Right(),    // Container is empty.
                     ),
                 ),
             ),

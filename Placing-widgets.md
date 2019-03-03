@@ -1,5 +1,3 @@
-# Placing widgets
-
 Apart from establishing the terminal layout, containers are meant to hold
 widgets. Each container can hold exactly one widget. Containers that have
 widgets cannot have sub-containers.

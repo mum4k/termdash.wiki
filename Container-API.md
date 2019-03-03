@@ -59,6 +59,12 @@ if _, err := container.New(
 }
 ```
 
+## Keyboard focus
+
+Containers track keyboard focus. By default, any keyboard events are only delivered to widget in the focused container. The user changes the focused container by clicking on any area within the container. If the focused container has a border, its color will change according to the value of the [container.FocusedColor](https://godoc.org/github.com/mum4k/termdash/container#FocusedColor) option.
+
+Note that widgets can also register for global keyboard events, see the [[Widget API|widget-api]] for more details.
+
 ## Splitting a container
 
 A container can either be split vertically or horizontally.
@@ -82,3 +88,43 @@ The **container.SplitVertical** option splits the current container into two sub
 The **container.SplitPercent** option is used to specify at what percentage to perform the split. I.e. the percentage of the containers width (when splitting vertically) or height (when splitting horizontally).
 
 The default value of the split is defined as a [package constant](https://godoc.org/github.com/mum4k/termdash/container#pkg-constants).
+
+## Style options for containers
+
+This section describes container options that specify its style or look.
+
+### Borders for containers
+
+Containers don't have any borders by default, use one of the following options to instruct Termdash to draw a border around a container.
+
+#### [container.Border](https://godoc.org/github.com/mum4k/termdash/container#Border):
+
+The **container.Border** option is used to enable the border and specify its line style. Refer to the [[Linestyle API|linestyle-api]] for the available line styles.
+
+#### [container.BorderColor](https://godoc.org/github.com/mum4k/termdash/container#BorderColor):
+
+The **container.BorderColor** option sets the color of the border. This option takes no effect when the container has no border.
+
+#### [container.FocusedColor](https://godoc.org/github.com/mum4k/termdash/container#FocusedColor):
+
+The **container.FocusedColor** option sets the color of the border when the container is focused. This option takes no effect when the container has no border.
+
+### Titles for containers
+
+Containers that have a border can also have a text title displayed in the border. The title isn't visible on a container without border.
+
+#### [container.BorderTitle](https://godoc.org/github.com/mum4k/termdash/container#BorderTitle):
+
+The **container.BorderTitle** option sets the title to display on the container. The title is displayed above the container and aligned according to the following alignment options.
+
+#### [container.BorderTitleAlignLeft](https://godoc.org/github.com/mum4k/termdash/container#BorderTitleAlignLeft):
+
+The **container.BorderTitleAlignLeft** option indicates that the container title should be aligned at the top left corner.
+
+#### [container.BorderTitleAlignCenter](https://godoc.org/github.com/mum4k/termdash/container#BorderTitleAlignCenter):
+
+The **container.BorderTitleAlignCenter** option indicates that the container title should be aligned at the top and center above the container.
+
+#### [container.BorderTitleAlignRight](https://godoc.org/github.com/mum4k/termdash/container#BorderTitleAlignRight):
+
+The **container.BorderTitleAlignRight** option indicates that the container title should be aligned at the top right corner.

@@ -1,5 +1,3 @@
-# Align API
-
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/align?status.png)](https://godoc.org/github.com/mum4k/termdash/align)
 
 The [align](https://godoc.org/github.com/mum4k/termdash/align) package exposes types that specify the alignment of elements.

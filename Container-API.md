@@ -189,7 +189,7 @@ Containers don't have any borders by default, use one of the following options t
 
 [[/images/container-api/border_styles.gif|border_styles]]
 
-The following code shows two containers with different border styles as shown above:
+The following code shows two containers with different border styles as shown above. The right container has the keyboard focus so its border is highlighted.
 
 ```go
 tb, err := termbox.New()
@@ -229,6 +229,28 @@ The **container.FocusedColor** option sets the color of the border when the cont
 ### Titles for containers
 
 Containers that have a border can also have a text title displayed in the border. The title isn't visible on a container without border.
+
+[[/images/container-api/border_title.gif|border_title]]
+
+The following code shows a container with a title in the border that is aligned to the right.
+
+```go
+tb, err := termbox.New()
+if err != nil {
+    panic(err)
+}
+defer tb.Close()
+
+c, err := container.New(
+    t,
+    container.Border(linestyle.Light),
+    container.BorderTitle("hello world"),
+    container.BorderTitleAlignRight(),
+)
+if err != nil {
+    return fmt.Errorf("container.New => %v", err)
+}
+```
 
 #### [container.BorderTitle](https://godoc.org/github.com/mum4k/termdash/container#BorderTitle):
 

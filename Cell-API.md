@@ -1,5 +1,3 @@
-# Cell API
-
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/cell?status.png)](https://godoc.org/github.com/mum4k/termdash/cell)
 
 The [cell](https://godoc.org/github.com/mum4k/termdash/cell) package exposes options that are applicable to every cell. Termdash interacts with the terminal via a cell based representation, i.e. the terminal is a 2-D buffer of cells. Each cell contains an ASCII or Unicode character and can have two options:

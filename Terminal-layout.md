@@ -1,5 +1,3 @@
-# Terminal layout
-
 Layout of the terminal is organized in a binary tree structure. Each container is a node in this tree. Unless the node was created empty, it contains one of the following:
 
 - two sub-containers; OR

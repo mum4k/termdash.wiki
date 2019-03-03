@@ -43,7 +43,7 @@ The **container.BorderColor** option sets the color of the border. This option t
 
 The **container.FocusedColor** option sets the color of the border when the container is focused. This option takes no effect when the container has no border.
 
-### Titles for containers
+## Titles for containers
 
 Containers that have a border can also have a text title displayed in the border. The title isn't visible on a container without border.
 

@@ -1,4 +1,4 @@
-## Terminal layout
+# Terminal layout
 
 Layout of the terminal is organized in a binary tree structure. Each container is a node in this tree. Unless the node was created empty, it contains one of the following:
 
@@ -14,31 +14,31 @@ This property is recursive, meaning developers can further split the sub-contain
 
 [[/images/container-api/container_splits.png|container_splits]]
 
-## Splitting a container
+# Splitting a container
 
 A container can either be split vertically or horizontally.
 
-### [container.SplitHorizontal](https://godoc.org/github.com/mum4k/termdash/container#SplitHorizontal):
+## [container.SplitHorizontal](https://godoc.org/github.com/mum4k/termdash/container#SplitHorizontal):
 
 The **container.SplitHorizontal** option splits the current container into two sub-containers:
 
 - Left sub-container, use [container.Left](https://godoc.org/github.com/mum4k/termdash/container#Left) to specify its options.
 - Right sub-container, use [container.Right](https://godoc.org/github.com/mum4k/termdash/container#Right) to specify its options.
 
-### [container.SplitVertical](https://godoc.org/github.com/mum4k/termdash/container#SplitVertical):
+## [container.SplitVertical](https://godoc.org/github.com/mum4k/termdash/container#SplitVertical):
 
 The **container.SplitVertical** option splits the current container into two sub-containers:
 
 - Top sub-container, use [container.Top](https://godoc.org/github.com/mum4k/termdash/container#Top) to specify its options.
 - Bottom sub-container, use [container.Bottom](https://godoc.org/github.com/mum4k/termdash/container#Bottom) to specify its options.
 
-### [container.SplitPercent](https://godoc.org/github.com/mum4k/termdash/container#SplitPercent):
+## [container.SplitPercent](https://godoc.org/github.com/mum4k/termdash/container#SplitPercent):
 
 The **container.SplitPercent** option is used to specify at what percentage to perform the split. I.e. the percentage of the containers width (when splitting vertically) or height (when splitting horizontally).
 
 The default value of the split is defined as a [package constant](https://godoc.org/github.com/mum4k/termdash/container#pkg-constants).
 
-## [container.New](https://godoc.org/github.com/mum4k/termdash/container#New):
+# [container.New](https://godoc.org/github.com/mum4k/termdash/container#New):
 
 The **container.New** function is used to constract a container. The API of this function uses a recursive builder patters, the complete layout of all the containers in the tree is established in a single call.
 

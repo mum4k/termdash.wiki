@@ -29,6 +29,7 @@
 - [[Container|container-api]]
   - [[Terminal layout|terminal-layout]]
   - [[Keyboard focus|keyboard-focus]]
+  - [[Placing widgets|placing-widgets]]
 
 ### Widgets layer
 

@@ -14,39 +14,6 @@ This property is recursive, meaning developers can further split the sub-contain
 
 [[/images/container-api/container_splits.png|container_splits]]
 
-## [container.New](https://godoc.org/github.com/mum4k/termdash/container#New):
-
-The **container.New** function is used to constract a container. The API of this function uses a recursive builder patters, the complete layout of all the containers in the tree is established in a single call.
-
-To create the terminal layout indicated in the diagram above, the developer can use the following call:
-
-```go
-tb, err := termbox.New()
-if err != nil {
-  return fmt.Errorf("termbox.New => %v", err)
-}
-
-if _, err := container.New(
-    tb,
-    container.SplitVertical(
-        container.Left(),                     // Container is empty.
-        container.Right(
-            container.SplitHorizontal(
-                container.Top(),               // Container is empty.
-                container.Bottom(
-                    container.SplitVertical(
-                        container.Left(),     // Container is empty.
-                        container.Right(),    // Container is empty.
-                    ),
-                ),
-            ),
-        ),
-    ),
-); err != nil {
-    return fmt.Errorf("container.New => %v", err)
-}
-```
-
 ## Splitting a container
 
 A container can either be split vertically or horizontally.
@@ -70,3 +37,48 @@ The **container.SplitVertical** option splits the current container into two sub
 The **container.SplitPercent** option is used to specify at what percentage to perform the split. I.e. the percentage of the containers width (when splitting vertically) or height (when splitting horizontally).
 
 The default value of the split is defined as a [package constant](https://godoc.org/github.com/mum4k/termdash/container#pkg-constants).
+
+## [container.New](https://godoc.org/github.com/mum4k/termdash/container#New):
+
+The **container.New** function is used to constract a container. The API of this function uses a recursive builder patters, the complete layout of all the containers in the tree is established in a single call.
+
+To create the terminal layout indicated in the diagram above, the developer can use the following call:
+
+```go
+tb, err := termbox.New()
+if err != nil {
+  return fmt.Errorf("termbox.New => %v", err)
+}
+
+if _, err := container.New(
+    tb,
+    container.SplitVertical(
+        container.Left(
+            container.Border(linestyle.Light),
+        ),
+        container.Right(
+            container.SplitHorizontal(
+                container.Top(
+                    container.Border(linestyle.Light),
+                ),
+                container.Bottom(
+                    container.SplitVertical(
+                        container.Left(
+                            container.Border(linestyle.Light),
+                        ),
+                        container.Right(
+                            container.Border(linestyle.Light),
+                        ),
+                    ),
+                ),
+            ),
+        ),
+    ),
+); err != nil {
+    return fmt.Errorf("container.New => %v", err)
+}
+```
+
+When executed, this results in the following terminal layout:
+
+[[/images/container-api/container_splits_actual.png|container_splits_actual]]

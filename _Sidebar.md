@@ -30,6 +30,7 @@
   - [[Terminal layout|terminal-layout]]
   - [[Keyboard focus|keyboard-focus]]
   - [[Placing widgets|placing-widgets]]
+  - [[Container style|container-style]]
 
 ### Widgets layer
 

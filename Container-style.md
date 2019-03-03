@@ -1,3 +1,5 @@
+[![Doc Status](https://godoc.org/github.com/mum4k/termdash/container?status.png)](https://godoc.org/github.com/mum4k/termdash/container)
+
 This section describes container options that specify its style or look.
 
 ## Borders for containers

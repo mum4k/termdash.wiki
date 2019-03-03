@@ -1,5 +1,3 @@
-# Mouse API
-
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/mouse?status.png)](https://godoc.org/github.com/mum4k/termdash/mouse)
 
 The [mouse](https://godoc.org/github.com/mum4k/termdash/mouse) package exposes types that represent mouse buttons.

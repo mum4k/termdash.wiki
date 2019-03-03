@@ -27,6 +27,7 @@
 ### Container layer
 
 - [[Container|container-api]]
+  - [[Terminal layout|terminal-layout]]
 
 ### Widgets layer
 

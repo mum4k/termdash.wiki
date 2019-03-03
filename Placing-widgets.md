@@ -1,3 +1,5 @@
+[![Doc Status](https://godoc.org/github.com/mum4k/termdash/container?status.png)](https://godoc.org/github.com/mum4k/termdash/container)
+
 Apart from establishing the terminal layout, containers are meant to hold
 widgets. Each container can hold exactly one widget. Containers that have
 widgets cannot have sub-containers.

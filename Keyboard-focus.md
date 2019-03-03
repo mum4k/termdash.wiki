@@ -4,6 +4,6 @@ Containers track keyboard focus. By default, any keyboard events are only delive
 
 Note that widgets can also register for global keyboard events, see the [[Widget API|widget-api]] for more details.
 
-The following diagram shows two containers, the right container has the keyboard focus so its border is highlighted. Refer to [[Container styles|container-styles]] for details about border styles and options that customize the colors.
+The following diagram shows two containers, the right container has the keyboard focus so its border is highlighted. Refer to [[Container style|container-style]] for details about border styles and options that customize the colors.
 
 [[/images/container-api/border_styles.png|border_styles]]

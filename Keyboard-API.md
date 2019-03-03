@@ -1,5 +1,3 @@
-# Keyboard API
-
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/keyboard?status.png)](https://godoc.org/github.com/mum4k/termdash/keyboard)
 
 The [keyboard](https://godoc.org/github.com/mum4k/termdash/keyboard) package exposes types that represent keys on the keyboard.

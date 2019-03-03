@@ -117,7 +117,7 @@ horizontally and vertically.
 
 The **container.AlignHorizontal** option is used to specify horizontal alignment for the widget. Refer to the [[Align API|align-api]] for alignment options.
 
-#### [container.AlignHorizontal](https://godoc.org/github.com/mum4k/termdash/container#AlignHorizontal)
+#### [container.AlignVertical](https://godoc.org/github.com/mum4k/termdash/container#AlignVertical)
 
 The **container.AlignVertical** option is used to specify vertical alignment for the widget. Refer to the [[Align API|align-api]] for alignment options.
 

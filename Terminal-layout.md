@@ -32,7 +32,7 @@ if _, err := container.New(
         container.Left(),                     // Container is empty.
         container.Right(
             container.SplitHorizontal(
-                container.Top()               // Container is empty.
+                container.Top(),               // Container is empty.
                 container.Bottom(
                     container.SplitVertical(
                         container.Left(),     // Container is empty.

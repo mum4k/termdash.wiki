@@ -58,3 +58,27 @@ if _, err := container.New(
     panic(err)
 }
 ```
+
+## Splitting a container
+
+A container can either be split vertically or horizontally.
+
+### [container.SplitHorizontal](https://godoc.org/github.com/mum4k/termdash/container#SplitHorizontal):
+
+The **container.SplitHorizontal** option splits the current container into two sub-containers:
+
+- Left sub-container, use [container.Left](https://godoc.org/github.com/mum4k/termdash/container#Left) to specify its options.
+- Right sub-container, use [container.Right](https://godoc.org/github.com/mum4k/termdash/container#Right) to specify its options.
+
+### [container.SplitVertical](https://godoc.org/github.com/mum4k/termdash/container#SplitVertical):
+
+The **container.SplitVertical** option splits the current container into two sub-containers:
+
+- Top sub-container, use [container.Top](https://godoc.org/github.com/mum4k/termdash/container#Top) to specify its options.
+- Bottom sub-container, use [container.Bottom](https://godoc.org/github.com/mum4k/termdash/container#Bottom) to specify its options.
+
+### [container.SplitPercent](https://godoc.org/github.com/mum4k/termdash/container#SplitPercent):
+
+The **container.SplitPercent** option is used to specify at what percentage to perform the split. I.e. the percentage of the containers width (when splitting vertically) or height (when splitting horizontally).
+
+The default value of the split is defined as a [package constant](https://godoc.org/github.com/mum4k/termdash/container#pkg-constants).

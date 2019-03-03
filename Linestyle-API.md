@@ -1,5 +1,3 @@
-# Linestyle API
-
 [![Doc Status](https://godoc.org/github.com/mum4k/termdash/linestyle?status.png)](https://godoc.org/github.com/mum4k/termdash/linestyle)
 
 The [linestyle](https://godoc.org/github.com/mum4k/termdash/linestyle) package exposes types that identify styles of lines drawn on the terminal. Lines are typically used when drawing boxes or borders.

@@ -82,3 +82,11 @@ if _, err := container.New(
 When executed, this results in the following terminal layout:
 
 [[/images/container-api/container_splits_actual.png|container_splits_actual]]
+
+# Margin and padding
+
+The terminal layout can be further adjusted by configuring margin and padding of containers. A **margin** is a cleared space on the outside of the container, i.e. between its border and whats beyond it. A **padding** is a cleared space on the inside of the container, i.e. between its border and its content.
+
+The following diagram gives a visual explanation of where margin and padding apply:
+
+[[/images/container-api/container_margin_padding.png|container_margin_padding]]

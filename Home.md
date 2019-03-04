@@ -13,6 +13,7 @@ This wiki is the main source of documentation for **users** and **developers** w
 - [TODO] Tutorials
 - [TODO] Widgets
 - [High-level design](https://github.com/mum4k/termdash/tree/master/doc/hld.md)
+- [Developing a new widget](https://github.com/mum4k/termdash/blob/master/doc/widget_development.md)
 
 ## Getting started
 

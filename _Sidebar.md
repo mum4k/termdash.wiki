@@ -34,7 +34,7 @@
 
 ### Widgets layer
 
-- [[Widgets|widgets-api]]
+- [[Widget|widget-api]]
   - [[BarChart|barchart-api]]
   - [[Button|button-api]]
   - [[Donut|donut-api]]

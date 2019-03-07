@@ -1,4 +1,4 @@
-# Termdash wiki
+# <img src="https://github.com/mum4k/termdash/blob/master/doc/images/termdash.png" alt="termdashlogo" type="image/png" width="30%">
 
 - [[Home|home]]
 - [[Introduction|introduction]]

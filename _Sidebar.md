@@ -27,7 +27,8 @@
 ### Container layer
 
 - [[Container|container-api]]
-  - [[Terminal layout|terminal-layout]]
+  - [[Binary tree layout|binary-tree-layout]]
+  - [[Grid layout|grid-layout]]
   - [[Keyboard focus|keyboard-focus]]
   - [[Placing widgets|placing-widgets]]
   - [[Container style|container-style]]

@@ -14,35 +14,30 @@ The grid package allows any combination of Rows and Columns, the following diagr
 
 [[/images/grid-api/grid.png|grid]]
 
-# Splitting a container
+# Using the grid builder
 
-A container can either be split vertically or horizontally.
+The developer first creates an instance of the **grid.Builder** object and then adds Rows, Columns or Widgets. Each Row or Column can contain:
 
-## [container.SplitHorizontal](https://godoc.org/github.com/mum4k/termdash/container#SplitHorizontal):
+- multiple sub-Rows and subColumns; OR
+- exactly one Widget.
 
-The **container.SplitHorizontal** option splits the current container into two sub-containers:
+## [grid.ColWidthPerc](https://godoc.org/github.com/mum4k/termdash/container/grid#ColWidthPerc):
 
-- Left sub-container, use [container.Left](https://godoc.org/github.com/mum4k/termdash/container#Left) to specify its options.
-- Right sub-container, use [container.Right](https://godoc.org/github.com/mum4k/termdash/container#Right) to specify its options.
+The **grid.ColWidthPerc** function defines a new Column of the specified width. The width is specified as a percentage of the parent's width. I.e. for the top-most Column, this will be percentage of the terminal's width. For a sub-Column, this will be a percentage of the parent's width. The parent is either a Row or a Column.
 
-## [container.SplitVertical](https://godoc.org/github.com/mum4k/termdash/container#SplitVertical):
+## [grid.RowHeightPerc](https://godoc.org/github.com/mum4k/termdash/container/grid#RowHeightPerc):
 
-The **container.SplitVertical** option splits the current container into two sub-containers:
+The **grid.RowHeightPerc** function defines a new Row of the specified height. The height is specified as a percentage of the parent's height. I.e. for the top-most Row, this will be percentage of the terminal's height. For a sub-Row, this will be a percentage of the parent's height. The parent is either a Row or a Column.
 
-- Top sub-container, use [container.Top](https://godoc.org/github.com/mum4k/termdash/container#Top) to specify its options.
-- Bottom sub-container, use [container.Bottom](https://godoc.org/github.com/mum4k/termdash/container#Bottom) to specify its options.
+## [grid.Widget](https://godoc.org/github.com/mum4k/termdash/container/grid#Widget):
 
-## [container.SplitPercent](https://godoc.org/github.com/mum4k/termdash/container#SplitPercent):
+The **grid.Widget** function adds the specified [[widget|widget-api]] into the current Row or Column. The developer can also specify any additional container options to be applied to the same container. See the [[Container API|container-api]] for more details about container options.
 
-The **container.SplitPercent** option is used to specify at what percentage to perform the split. I.e. the percentage of the containers width (when splitting vertically) or height (when splitting horizontally).
+## Creating grid layouts
 
-The default value of the split is defined as a [package constant](https://godoc.org/github.com/mum4k/termdash/container#pkg-constants).
+The **grid.New** function is used to construct a **grid.Builder** instance. The builder's **Add** method is used to add grid elements. When all the desired elements were added, the developer calls the **Build** methods which returns container options that correspond to the desired grid layout.
 
-# [container.New](https://godoc.org/github.com/mum4k/termdash/container#New):
-
-The **container.New** function is used to constract a container. The API of this function uses a recursive builder patters, the complete layout of all the containers in the tree is established in a single call.
-
-To create the terminal layout indicated in the diagram above, the developer can use the following call:
+To create the terminal layout indicated in the diagram above, the developer can use the following code:
 
 ```go
 tb, err := termbox.New()
@@ -50,146 +45,54 @@ if err != nil {
   return fmt.Errorf("termbox.New => %v", err)
 }
 
-if _, err := container.New(
-    tb,
-    container.SplitVertical(
-        container.Left(
-            container.Border(linestyle.Light),
-        ),
-        container.Right(
-            container.SplitHorizontal(
-                container.Top(
-                    container.Border(linestyle.Light),
-                ),
-                container.Bottom(
-                    container.SplitVertical(
-                        container.Left(
-                            container.Border(linestyle.Light),
-                        ),
-                        container.Right(
-                            container.Border(linestyle.Light),
-                        ),
-                    ),
-                ),
-            ),
-        ),
+b, err := button.New("button", func() error {
+  return nil
+})
+if err != nil {
+  return fmt.Errorf("button.New => %v", err)
+}
+
+builder := grid.New()
+builder.Add(
+  grid.ColWidthPerc(50,
+    grid.Widget(addB,
+      container.Border(linestyle.Light),
     ),
-); err != nil {
-    return fmt.Errorf("container.New => %v", err)
+  ),
+)
+builder.Add(
+  grid.RowHeightPerc(50,
+    grid.Widget(addB,
+      container.Border(linestyle.Light),
+    ),
+  ),
+)
+builder.Add(
+  grid.ColWidthPerc(25,
+    grid.Widget(addB,
+      container.Border(linestyle.Light),
+    ),
+  ),
+)
+builder.Add(
+  grid.ColWidthPerc(25,
+    grid.Widget(addB,
+      container.Border(linestyle.Light),
+    ),
+  ),
+)
+
+gridOpts, err := builder.Build()
+if err != nil {
+  return fmt.Errorf("builder.Build => %v", err)
+}
+
+c, err := container.New(t, gridOpts...)
+if err != nil {
+  return fmt.Errorf("container.New => %v", err)
 }
 ```
 
 When executed, this results in the following terminal layout:
 
-[[/images/container-api/container_splits_actual.png|container_splits_actual]]
-
-# Margin and padding
-
-The terminal layout can be further adjusted by configuring margin and padding of containers. A **margin** is a cleared space on the outside of the container, i.e. between its border and whats beyond it. A **padding** is a cleared space on the inside of the container, i.e. between its border and its content.
-
-The following diagram gives a visual explanation of where margin and padding apply:
-
-[[/images/container-api/container_margin_padding.png|container_margin_padding]]
-
-The margin or padding can be applied to a container by specifying absolute or relative values.
-
-### Absolute values
-
-Absolute margin or padding is specified as the amount of **cells** that should be cleared. When specifying absolute values, the padding remains unchanged even if the terminal and container size changes.
-
-Use one of the following options to specify absolute margin:
-
-- [container.MarginTop](https://godoc.org/github.com/mum4k/termdash/container/#MarginTop)
-- [container.MarginRight](https://godoc.org/github.com/mum4k/termdash/container/#MarginRight)
-- [container.MarginBottom](https://godoc.org/github.com/mum4k/termdash/container/#MarginBottom)
-- [container.MarginLeft](https://godoc.org/github.com/mum4k/termdash/container/#MarginLeft)
-
-Use one of the following options to specify absolute padding:
-
-- [container.PaddingTop](https://godoc.org/github.com/mum4k/termdash/container/#PaddingTop)
-- [container.PaddingRight](https://godoc.org/github.com/mum4k/termdash/container/#PaddingRight)
-- [container.PaddingBottom](https://godoc.org/github.com/mum4k/termdash/container/#PaddingBottom)
-- [container.PaddingLeft](https://godoc.org/github.com/mum4k/termdash/container/#PaddingLeft)
-
-### Relative values
-
-Relative margin or padding is specified as a percentage of the container's size. Specifying relative values is useful to accommodate terminal and container size changes. When the terminal size changes, so does the padding or margin.
-
-Use one of the following options to specify relative margin. The **top** and **bottom** values are specified as percentage of the container's **height**.
-
-- [container.MarginTopPercent](https://godoc.org/github.com/mum4k/termdash/container/#MarginTopPercent)
-- [container.MarginBottomPercent](https://godoc.org/github.com/mum4k/termdash/container/#MarginBottomPercent)
-
-The **right** and **left** values are specified as percentage of the container's **width**.
-
-- [container.MarginRightPercent](https://godoc.org/github.com/mum4k/termdash/container/#MarginRightPercent)
-- [container.MarginLeftPercent](https://godoc.org/github.com/mum4k/termdash/container/#MarginLeftPercent)
-
-Use one of the following options to specify relative padding. The **top** and **bottom** values are specified as percentage of the container's **height**.
-
-- [container.PaddingTopPercent](https://godoc.org/github.com/mum4k/termdash/container/#PaddingTopPercent)
-- [container.PaddingBottomPercent](https://godoc.org/github.com/mum4k/termdash/container/#PaddingBottomPercent)
-
-The **right** and **left** values are specified as percentage of the container's **width**.
-
-- [container.PaddingRightPercent](https://godoc.org/github.com/mum4k/termdash/container/#PaddingRightPercent)
-- [container.PaddingLeftPercent](https://godoc.org/github.com/mum4k/termdash/container/#PaddingLeftPercent)
-
-## Applying margin and padding to containers
-
-The following code snippet demonstrates application and effect of margin and padding. The left container has both margin and padding applied. The right container has none of these options. Both containers contain a single button and have a border.
-
-```go
-t, err := termbox.New()
-if err != nil {
-    return fmt.Errorf("termbox.New => %v", err)
-}
-defer t.Close()
-
-addB, err := button.New("(a)dd", func() error {
-    return nil
-})
-if err != nil {
-    return fmt.Errorf("button.New => %v", err)
-}
-
-subB, err := button.New("(s)ubtract", func() error {
-    return nil
-})
-if err != nil {
-    return fmt.Errorf("button.New => %v", err)
-}
-
-c, err := container.New(
-    t,
-    container.Border(linestyle.Light),
-    container.SplitHorizontal(
-        container.Top(),
-        container.Bottom(
-            container.SplitVertical(
-                container.Left(
-                    container.PlaceWidget(addB),
-                    container.AlignHorizontal(align.HorizontalRight),
-                    container.Border(linestyle.Light),
-                    container.MarginBottom(3),
-                    container.MarginRight(1),
-                    container.PaddingRight(3),
-                ),
-                container.Right(
-                    container.PlaceWidget(subB),
-                    container.AlignHorizontal(align.HorizontalLeft),
-                    container.Border(linestyle.Light),
-                ),
-            ),
-        ),
-        container.SplitPercent(60),
-    ),
-)
-if err != nil {
-    return fmt.Errorf("container.New => %v", err)
-}
-```
-
-The code above results in the following layout:
-
-[[/images/container-api/container_margin_padding_actual.png|container_margin_padding_actual]]
+[[/images/grid-api/grid_actual.png|grid_actual]]

@@ -42,7 +42,7 @@ The default value of the split is defined as a [package constant](https://godoc.
 
 # [container.New](https://godoc.org/github.com/mum4k/termdash/container#New):
 
-The **container.New** function is used to constract a container. The API of this function uses a recursive builder patters, the complete layout of all the containers in the tree is established in a single call.
+The **container.New** function is used to construct a container. The API of this function uses a recursive builder patters, the complete layout of all the containers in the tree is established in a single call.
 
 To create the terminal layout indicated in the diagram above, the developer can use the following call:
 

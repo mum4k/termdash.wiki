@@ -25,9 +25,13 @@ The developer first creates an instance of the **grid.Builder** object and then 
 
 The **grid.ColWidthPerc** function defines a new Column of the specified width. The width is specified as a percentage of the parent's width. I.e. for the top-most Column, this will be percentage of the terminal's width. For a sub-Column, this will be a percentage of the parent's width. The parent is either a Row or a Column.
 
+The sum of all Column widths on the same level cannot be more than 100%. If it is less than 100%, the last Column will stretch to the edge of the screen.
+
 ## [grid.RowHeightPerc](https://godoc.org/github.com/mum4k/termdash/container/grid#RowHeightPerc):
 
 The **grid.RowHeightPerc** function defines a new Row of the specified height. The height is specified as a percentage of the parent's height. I.e. for the top-most Row, this will be percentage of the terminal's height. For a sub-Row, this will be a percentage of the parent's height. The parent is either a Row or a Column.
+
+The sum of all Row heights on the same level cannot be more than 100%. If it is less than 100%, the last Row will stretch to the edge of the screen.
 
 ## [grid.Widget](https://godoc.org/github.com/mum4k/termdash/container/grid#Widget):
 

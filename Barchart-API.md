@@ -70,6 +70,10 @@ Which results in the following barchart:
 
 [[/images/barchart-api/five_values.png|five_values]]
 
+## [barchart.Option](https://godoc.org/github.com/mum4k/termdash/widgets/barchart#Option)
+
+Both the **barchart.New** function and the **BarChart.Values** method accept options that change how the barchart behaves and looks. See the [[BarChart Options|barchart-options]] page for more details.
+
 ## Keyboard input
 
 The barchart widget doesn't support keyboard input.

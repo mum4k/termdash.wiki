@@ -29,6 +29,7 @@
 - [[Container|container-api]]
   - [[Binary tree layout|binary-tree-layout]]
   - [[Grid layout|grid-layout]]
+  - [[Dynamic layout|dynamic-layout]]
   - [[Margin and padding|margin-and-padding]]
   - [[Keyboard focus|keyboard-focus]]
   - [[Placing widgets|placing-widgets]]

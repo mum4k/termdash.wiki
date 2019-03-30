@@ -16,3 +16,4 @@ Developers have two options when it comes to building the terminal layout.
 The created layout can be further customized by any of the following:
 
 1. Defining margin or padding, see [[Margin and padding|margin-and-padding]].
+2. Dynamically changing the layout by updating the individual containers, see [[Dynamic layout|dynamic-layout]].

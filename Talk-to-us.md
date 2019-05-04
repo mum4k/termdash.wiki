@@ -8,6 +8,6 @@ Whether you spot a bug or want to discuss a potential feature, feel free to open
 
 ## Email
 
-termdash@termdash.com
+termdash@termdash.dev
 
 If you want to talk directly to the developers (e.g. discuss a sensitive issue), feel free to send us an email.

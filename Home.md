@@ -58,7 +58,7 @@ Windows applications are supported, e.g. native command prompt or power shell. U
 
 ## Projects using Termdash
 
-- [grafterm](https://github.com/slok/grafterm)
+- [grafterm](https://github.com/slok/grafterm): Metrics dashboards visualization on the terminal.
 
 ## Questions or need help?
 

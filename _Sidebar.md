@@ -17,6 +17,7 @@
 - [[Mouse|mouse-api]]
 - [[Terminal|terminal-api]]
   - [[Termbox|termbox-api]]
+  - [[Tcell|tcell-api]]
 
 ### Infrastructure layer
 

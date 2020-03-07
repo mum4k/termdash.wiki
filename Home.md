@@ -9,11 +9,8 @@ This wiki is the main source of documentation for **users** and **developers** w
 - [[Introduction|introduction]]
 - [Release Notes](https://github.com/mum4k/termdash/blob/master/CHANGELOG.md)
 - [[API Documentation|api-documentation]]
-- [TODO] Widget library
-- [TODO] Testing Termdash applications.
 - [High-level design](https://github.com/mum4k/termdash/tree/master/doc/hld.md)
 - [Developing a new widget](https://github.com/mum4k/termdash/blob/master/doc/widget_development.md)
-- [TODO] Developing widgets externally.
 
 ## Getting started
 

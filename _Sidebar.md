@@ -40,3 +40,7 @@
 
 - [[Widget|widget-api]]
   - [[BarChart|barchart-api]]
+
+### Tips and tricks
+
+- [[Debugging|debugging]]

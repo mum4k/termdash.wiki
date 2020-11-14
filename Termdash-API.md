@@ -40,9 +40,9 @@ The following code snippet starts Termdash with an empty container and no widget
 
 ```go
 // Create the terminal.
-t, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
-    return fmt.Errorf("termbox.New => %v", err)
+    return fmt.Errorf("tcell.New => %v", err)
 }
 defer t.Close()
 
@@ -81,9 +81,9 @@ The following code snippet starts Termdash with an empty container and no widget
 
 ```go
 // Create the terminal.
-t, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
-    return fmt.Errorf("termbox.New => %v", err)
+    return fmt.Errorf("tcell.New => %v", err)
 }
 defer t.Close()
 

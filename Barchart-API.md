@@ -26,7 +26,7 @@ The following code displays five bars with values 1 through 5 and the relative m
 
 ```go
 func main() {
-    t, err := termbox.New()
+    t, err := tcell.New()
     if err != nil {
         panic(err)
     }

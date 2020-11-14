@@ -55,9 +55,9 @@ The **right** and **left** values are specified as percentage of the container's
 The following code snippet demonstrates application and effect of margin and padding. The left container has both margin and padding applied. The right container has none of these options. Both containers contain a single button and have a border.
 
 ```go
-t, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
-    return fmt.Errorf("termbox.New => %v", err)
+    return fmt.Errorf("tcell.New => %v", err)
 }
 defer t.Close()
 

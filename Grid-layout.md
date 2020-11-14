@@ -52,9 +52,9 @@ The **grid.New** function is used to construct a **grid.Builder** instance. The 
 To create the terminal layout indicated in the diagram above, the developer can use the following code:
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
-  return fmt.Errorf("termbox.New => %v", err)
+  return fmt.Errorf("tcell.New => %v", err)
 }
 
 b, err := button.New("button", func() error {

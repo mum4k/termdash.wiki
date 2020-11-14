@@ -29,11 +29,11 @@ The **Container.Update** method applies the specified options to a container wit
 The following code places a button widget inside a container and then updates the container by replacing the button with a text widget:
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
     panic(err)
 }
-defer tb.Close()
+defer t.Close()
 
 b, err := button.New("hello world", func() error {
     return nil
@@ -69,11 +69,11 @@ When container is updated by adding a new split, any previously placed widgets o
 The following code places a button widget inside a container and then updates the container by splitting it into two and placing a button and a text widget:
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
     panic(err)
 }
-defer tb.Close()
+defer t.Close()
 
 b, err := button.New("hello world", func() error {
     return nil

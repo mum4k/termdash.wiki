@@ -47,13 +47,13 @@ The **container.New** function is used to construct a container. The API of this
 To create the terminal layout indicated in the diagram above, the developer can use the following code:
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
-  return fmt.Errorf("termbox.New => %v", err)
+  return fmt.Errorf("tcell.New => %v", err)
 }
 
 if _, err := container.New(
-    tb,
+    t,
     container.SplitVertical(
         container.Left(
             container.Border(linestyle.Light),

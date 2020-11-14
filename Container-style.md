@@ -11,11 +11,11 @@ Containers don't have any borders by default, use one of the following options t
 The following code shows two containers with different border styles as shown above. The right container has the keyboard focus so its border is highlighted.
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
     panic(err)
 }
-defer tb.Close()
+defer t.Close()
 
 c, err := container.New(
     t,
@@ -54,11 +54,11 @@ Containers that have a border can also have a text title displayed in the border
 The following code shows a container with a title in the border that is aligned to the right.
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
     panic(err)
 }
-defer tb.Close()
+defer t.Close()
 
 c, err := container.New(
     t,

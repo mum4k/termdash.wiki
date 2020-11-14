@@ -22,11 +22,11 @@ The **container.PlaceWidget** option places the provided widget into the contain
 The following code places a button widget inside a container as shown above:
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
     panic(err)
 }
-defer tb.Close()
+defer t.Close()
 
 b, err := button.New("hello world", func() error {
     return nil
@@ -55,11 +55,11 @@ horizontally and vertically.
 The following code aligns the button widget into the top right corner as shown above:
 
 ```go
-tb, err := termbox.New()
+t, err := tcell.New()
 if err != nil {
     panic(err)
 }
-defer tb.Close()
+defer t.Close()
 
 b, err := button.New("hello world", func() error {
     return nil

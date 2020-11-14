@@ -40,10 +40,3 @@
 
 - [[Widget|widget-api]]
   - [[BarChart|barchart-api]]
-  - [[Button|button-api]]
-  - [[Donut|donut-api]]
-  - [[Gauge|gauge-api]]
-  - [[LineChart|linechart-api]]
-  - [[SegmentDisplay|segmentdisplay-api]]
-  - [[Sparkline|sparkline-api]]
-  - [[Text|text-api]]

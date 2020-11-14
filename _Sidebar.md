@@ -16,8 +16,8 @@
 - [[Keyboard|keyboard-api]]
 - [[Mouse|mouse-api]]
 - [[Terminal|terminal-api]]
-  - [[Termbox|termbox-api]]
   - [[Tcell|tcell-api]]
+  - [[Termbox|termbox-api]] (unsupported)
 
 ### Infrastructure layer
 

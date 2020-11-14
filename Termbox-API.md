@@ -2,6 +2,8 @@
 
 The [termbox](https://godoc.org/github.com/mum4k/termdash/terminal/termbox) package implements the [[Terminal API|terminal-api]] using the [termbox-go](https://github.com/nsf/termbox-go). Termbox provides cell based access to the terminal.
 
+Prefer to use [[Tcell API|tcell-api]] instead, nsf/termbox-go is no longer maintained.
+
 The public API surface of this package consists of the following:
 
 ## [termbox.New](https://godoc.org/github.com/mum4k/termdash/terminal/termbox#New)

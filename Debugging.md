@@ -2,6 +2,12 @@ Debugging `Termdash` applications can be challenging, because one cannot use reg
 
 This page suggests a few ways of getting around this limitation.
 
+## Using the `log` package.
+
+The `log` package has a function that allows redirection of all logged messages into a file:
+
+https://godoc.org/log#SetOutput
+
 ## Using the text widget.
 
 `Termdash` comes with a `Text` widget which is capable of displaying any text messages. If your application allows it, consider including a separate `Text` widget in your layout and have it display any debug messages directly on the terminal.

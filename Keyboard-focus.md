@@ -50,10 +50,10 @@ In addition to the **container.KeyFocusNext** and **container.KeyFocusPrevious**
 
 The **container.KeyFocusGroups** assigns a container into focus groups each identified by a number.
 
-#### [container.KeyFocusGroupNext](https://godoc.org/github.com/mum4k/termdash/container#KeyFocusGroupNext):
+#### [container.KeyFocusGroupsNext](https://godoc.org/github.com/mum4k/termdash/container#KeyFocusGroupsNext):
 
-The **container.KeyFocusGroupNext** is like the **container.KeyFocusNext** option, but the keys configured using this option only move the keyboard focus within a single focus group. The key only takes effect if the currently focused container is a part of the same focus group.
+The **container.KeyFocusGroupsNext** is like the **container.KeyFocusNext** option, but the keys configured using this option only move the keyboard focus within the specified focus groups. The key only takes effect if the currently focused container is a part of one of the specified focus groups.
 
-#### [container.KeyFocusGroupPrevious](https://godoc.org/github.com/mum4k/termdash/container#KeyFocusGroupPrevious):
+#### [container.KeyFocusGroupsPrevious](https://godoc.org/github.com/mum4k/termdash/container#KeyFocusGroupsPrevious):
 
-The **container.KeyFocusGroupPrevious** is like the **container.KeyFocusPrevious** option, but the keys configured using this option only move the keyboard focus within a single focus group. The key only takes effect if the currently focused container is a part of the same focus group.
+The **container.KeyFocusGroupsPrevious** is like the **container.KeyFocusPrevious** option, but the keys configured using this option only move the keyboard focus within the specified focus groups. The key only takes effect if the currently focused container is a part of one of the specified focus groups.

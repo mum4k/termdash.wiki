@@ -60,6 +60,7 @@ Windows applications are supported, e.g. native command prompt or power shell. U
 - [grafterm](https://github.com/slok/grafterm): Metrics dashboards visualization on the terminal.
 - [perfstat](https://github.com/flaviostutz/perfstat): Analyze and show tips about possible bottlenecks in Linux systems.
 - [gex](https://github.com/Tosch110/gex): Cosmos SDK explorer in-terminal.
+- [ali](https://github.com/nakabonne/ali): ALI HTTP load testing tool with realtime analysis.
 
 ## Questions or need help?
 
